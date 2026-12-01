@@ -5,6 +5,6 @@ The Fong Lab is a team of scientists and engineers seeking to understand how act
 
 {%
   include figure.html
-  image="images/photos/2025-05-15_lab-photo.jpg"
+  image="images/photos/2026-10-01_lab-photo.jpg" style="width: 4800px; height: 3200px; object-fit: cover; object-position: center;"
   width="90%"
 %}
